@@ -1,0 +1,160 @@
+{
+  "version": 3,
+  "formatVersion": 2,
+  "fileName": "changes.all",
+  "updatedAt": 1796036797380,
+  "masterItemsL": [],
+  "masterItemsR": [],
+  "changeFolders": [
+    {
+      "id": "folder_1796034469926_1",
+      "name": "File 1",
+      "pageCount": 1,
+      "updatedAt": 1796034469926,
+      "pages": [
+        [
+          {
+            "id": 1796034017174.1619,
+            "type": "text",
+            "x": 72,
+            "y": 54,
+            "w": 459,
+            "h": 724,
+            "z": 3,
+            "layer": "Default",
+            "stroke": "#000000",
+            "fill": "#ffffff",
+            "font": "'Shreelipi_0714'",
+            "size": 12,
+            "leading": 14.4,
+            "tracking": 0,
+            "wordSpacing": 0,
+            "rotate": 0,
+            "skew": 0,
+            "sides": 6,
+            "inset": 0,
+            "text": "bhade ins ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ▼",
+            "richHtml": "bhade ins <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <br><div class=\"sel-handle h-nw\" data-dir=\"nw\"></div><div class=\"sel-handle h-n\" data-dir=\"n\"></div><div class=\"sel-handle h-ne\" data-dir=\"ne\"></div><div class=\"sel-handle h-e\" data-dir=\"e\"></div><div class=\"sel-handle h-se\" data-dir=\"se\"></div><div class=\"sel-handle h-s\" data-dir=\"s\"></div><div class=\"sel-handle h-sw\" data-dir=\"sw\"></div><div class=\"sel-handle h-w\" data-dir=\"w\"></div><div class=\"windowshade-top\"></div><div class=\"windowshade-bot overflow\" title=\"Text Overflow — Click to Thread\">▼</div>",
+            "locked": true
+          }
+        ]
+      ],
+      "pageMasterConfig": [
+        {
+          "L": false,
+          "R": false
+        }
+      ]
+    },
+    {
+      "id": "folder_1796036741847_2",
+      "name": "File 2",
+      "pageCount": 1,
+      "updatedAt": 1796036741847,
+      "pages": [
+        [
+          {
+            "id": 1796034017174.1619,
+            "type": "text",
+            "x": 72,
+            "y": 54,
+            "w": 459,
+            "h": 724,
+            "z": 3,
+            "layer": "Default",
+            "stroke": "#000000",
+            "fill": "#ffffff",
+            "font": "'Shreelipi_0714'",
+            "size": 12,
+            "leading": 14.4,
+            "tracking": 0,
+            "wordSpacing": 0,
+            "rotate": 0,
+            "skew": 0,
+            "sides": 6,
+            "inset": 0,
+            "text": "bhade ins ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ^mSo> nÌ I§S>mMo à_mUnÌ ▼",
+            "richHtml": "bhade ins <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <span class=\"pm-sel-span\" data-locked-font=\"'Shreelipi_0714'\" style=\"color: rgb(0, 255, 0); font-size: 36px; font-weight: bold; font-family: Shreelipi_0714 !important;\">^mSo&gt; nÌ</span> I§S&gt;mMo à_mUnÌ <br><div class=\"sel-handle h-nw\" data-dir=\"nw\"></div><div class=\"sel-handle h-n\" data-dir=\"n\"></div><div class=\"sel-handle h-ne\" data-dir=\"ne\"></div><div class=\"sel-handle h-e\" data-dir=\"e\"></div><div class=\"sel-handle h-se\" data-dir=\"se\"></div><div class=\"sel-handle h-s\" data-dir=\"s\"></div><div class=\"sel-handle h-sw\" data-dir=\"sw\"></div><div class=\"sel-handle h-w\" data-dir=\"w\"></div><div class=\"windowshade-top\"></div><div class=\"windowshade-bot overflow\" title=\"Text Overflow — Click to Thread\">▼</div>",
+            "locked": true
+          }
+        ]
+      ],
+      "pageMasterConfig": [
+        {
+          "L": false,
+          "R": false
+        }
+      ]
+    },
+    {
+      "id": "folder_1796036771797_3",
+      "name": "File 3",
+      "pageCount": 1,
+      "updatedAt": 1796036771797,
+      "pages": [
+        [
+          {
+            "id": 1796036752249.5176,
+            "type": "text",
+            "x": 261,
+            "y": 209,
+            "w": 220,
+            "h": 48,
+            "z": 3,
+            "layer": "Default",
+            "stroke": "#000000",
+            "fill": "#ffffff",
+            "font": "'Noto Sans Devanagari', Mangal, sans-serif",
+            "size": 12,
+            "leading": 14.4,
+            "tracking": 0,
+            "wordSpacing": 0,
+            "rotate": 0,
+            "skew": 0,
+            "sides": 6,
+            "inset": 0,
+            "text": "मजकूर येथे लिहादुसरे फाईल आहे▼",
+            "richHtml": "मजकूर येथे लिहा<div>दुसरे फाईल आहे<br><div class=\"sel-handle h-nw\" data-dir=\"nw\"></div><div class=\"sel-handle h-n\" data-dir=\"n\"></div><div class=\"sel-handle h-ne\" data-dir=\"ne\"></div><div class=\"sel-handle h-e\" data-dir=\"e\"></div><div class=\"sel-handle h-se\" data-dir=\"se\"></div><div class=\"sel-handle h-s\" data-dir=\"s\"></div><div class=\"sel-handle h-sw\" data-dir=\"sw\"></div><div class=\"sel-handle h-w\" data-dir=\"w\"></div><div class=\"windowshade-top\"></div><div class=\"windowshade-bot overflow\" title=\"Text Overflow — Click to Thread\">▼</div></div>"
+          }
+        ]
+      ],
+      "pageMasterConfig": [
+        {
+          "L": false,
+          "R": false
+        }
+      ]
+    },
+    {
+      "id": "folder_1796036789878_4",
+      "name": "File 4",
+      "pageCount": 1,
+      "updatedAt": 1796036789878,
+      "pages": [
+        [
+          {
+            "id": 1796036783347.465,
+            "type": "familyTree",
+            "topBranches": 1,
+            "botBranches": 2,
+            "stubHeight": 34,
+            "strokeWidth": 2,
+            "x": 112,
+            "y": 124,
+            "w": 220,
+            "h": 72,
+            "stroke": "#000000",
+            "z": 4,
+            "layer": "Default"
+          }
+        ]
+      ],
+      "pageMasterConfig": [
+        {
+          "L": false,
+          "R": false
+        }
+      ]
+    }
+  ]
+}
