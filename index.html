@@ -1,1 +1,536 @@
-{}
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<title>Untitled-1 - Adobe PageMaker 7.0 AI Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+</head>
+<body>
+<div class="titlebar">
+<div style="display:flex;align-items:center;gap:6px;min-width:0;">
+<span class="pm-icon">PM</span>
+<span id="docTitleText">Adobe PageMaker 7.0 - [Untitled-1.pmd]</span>
+<span id="saveStatusBadge" class="save-status-badge status-saved">Saved</span>
+<span id="uiModeBadge" class="ui-mode-badge" onclick="toggleClassicModernMode()" title="Classic / Modern UI बदला">Classic UI</span>
+</div>
+<div id="statusBar">Page 1 of 1 | 100%</div>
+</div>
+<div class="menubar" id="menubar">
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">File</button>
+<div class="dropdown">
+<button onclick="newPublication()">New... <span>Ctrl+N</span></button>
+<button onclick="openProjectDashboard()">Project Dashboard & Templates</button>
+<button onclick="document.getElementById('openFileInput').click()">Open Project Backup... <span>Ctrl+O</span></button>
+<button onclick="openRecentModal()">Recent Publications</button>
+<button onclick="closePublication()">Close <span>Ctrl+W</span></button>
+<div class="sep"></div>
+<button onclick="saveProjectFileDirect()">Save Project (.pmd.json) <span>Ctrl+S</span></button>
+<button onclick="saveProjectFileAsDirect()">Save Project As... <span>Shift+Ctrl+S</span></button>
+<button onclick="toggleAutoSave()">Auto Save: <b id="autoSaveLabel">ON</b></button>
+<button onclick="openRecoveryBackupModal()">Crash Recovery & Backups</button>
+<button onclick="saveSafetyBaseline()">Save Safety Baseline Snapshot</button>
+<button onclick="restoreSafetyBaseline()">Restore Safety Baseline</button>
+<div class="sep"></div>
+<button onclick="saveBundleToFolders()">Save Current Pages as Folder</button>
+<button onclick="exportChangesAll()">Export changes.all (1-Click)</button>
+<button onclick="document.getElementById('loadChangesAllInput').click()">Load changes.all File...</button>
+<button onclick="clearSavedCache()">Clear Saved Cache</button>
+<div class="sep"></div>
+<button onclick="exportProjectBackup()">Export Project Backup (.pmd)</button>
+<button onclick="revertPublication()">Revert</button>
+<div class="sep"></div>
+<button onclick="document.getElementById('placeFileInput').click()">Place Image / Text... <span>Ctrl+D</span></button>
+<button onclick="openLinksManager()">Links Manager... <span>Shift+Ctrl+D</span></button>
+<button onclick="openImageLibraryModal()">Image & Media Library</button>
+<div class="sep"></div>
+<button onclick="openDocSetup()">Document Setup... <span>Shift+Ctrl+P</span></button>
+<button onclick="openPDFExportModal()">Export PDF (Print Studio)</button>
+<button onclick="openPrintModal()">Print / Clean Preview... <span>Ctrl+P</span></button>
+<button onclick="openPreferences()">Preferences & Presets...</button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">Edit</button>
+<div class="dropdown">
+<button onclick="undoAction()">Undo <span>Ctrl+Z</span></button>
+<button onclick="redoAction()">Redo <span>Shift+Ctrl+Z</span></button>
+<button onclick="openHistoryViewerModal()">History Timeline</button>
+<div class="sep"></div>
+<button onclick="cutItem()">Cut <span>Ctrl+X</span></button>
+<button onclick="copyItem()">Copy <span>Ctrl+C</span></button>
+<button onclick="pasteItem()">Paste <span>Ctrl+V</span></button>
+<button onclick="duplicateSelected()">Duplicate <span>Ctrl+D</span></button>
+<button onclick="openPasteMultiple()">Paste Multiple...</button>
+<button onclick="deleteSelected()">Clear <span>Del</span></button>
+<div class="sep"></div>
+<button onclick="selectAllItems()">Select All <span>Ctrl+A</span></button>
+<button onclick="deselectAllItems()">Deselect All <span>Shift+Ctrl+A</span></button>
+<div class="sep"></div>
+<button onclick="toggleStoryView()">Edit Story <span>Ctrl+E</span></button>
+<button onclick="openCommandPalette()">Quick Command Search <span>Ctrl+K</span></button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">Layout</button>
+<div class="dropdown">
+<button onclick="goToPagePrompt()">Go to Page... <span>Alt+Ctrl+G</span></button>
+<button onclick="openInsertPagesModal()">Insert Pages...</button>
+<button onclick="openRemovePagesModal()">Remove Pages...</button>
+<button onclick="duplicateCurrentPage()">Duplicate Current Page</button>
+<button onclick="openSortPagesModal()">Sort / Reorder Pages...</button>
+<button onclick="openPageThumbnailsModal()">Page Thumbnails</button>
+<div class="sep"></div>
+<button onclick="openColumnGuide()">Column Guides...</button>
+<button onclick="openBleedSafeModal()">Bleed, Safe Area & Gutter...</button>
+<button onclick="copyMasterGuides()">Copy Master Guides</button>
+<button onclick="toggleAutoflow()">Autoflow: <b id="autoflowLabel">OFF</b></button>
+<button onclick="autoLayoutCurrentPage()">Smart Auto-Arrange Page</button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">Type</button>
+<div class="dropdown">
+<button onclick="toggleProp('bold')">Bold <span>Shift+Ctrl+B</span></button>
+<button onclick="toggleProp('italic')">Italic <span>Shift+Ctrl+I</span></button>
+<button onclick="toggleProp('underline')">Underline <span>Shift+Ctrl+U</span></button>
+<button onclick="toggleProp('strike')">Strikethrough</button>
+<button onclick="toggleProp('reverse')">Reverse</button>
+<div class="sep"></div>
+<button onclick="setAlign('left')">Align Left</button>
+<button onclick="setAlign('center')">Align Center</button>
+<button onclick="setAlign('right')">Align Right</button>
+<button onclick="setAlign('justify')">Justify</button>
+<div class="sep"></div>
+<button onclick="openFontManagerModal()">Font Manager & Missing Font Check</button>
+<button onclick="openLegacyConverterModal()">Legacy ↔ Unicode Lab</button>
+<button onclick="convertNumeralsInDoc()">Marathi / English Numerals</button>
+<button onclick="speakSelectedMarathi()">Read Aloud (मराठी वाचन)</button>
+<div class="sep"></div>
+<button onclick="openIndentsModal()">Indents/Tabs... <span>Ctrl+I</span></button>
+<button onclick="openParagraphRulesModal()">Paragraph Rules...</button>
+<button onclick="openDefineStylesModal()">Character & Paragraph Styles...</button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">Element</button>
+<div class="dropdown">
+<button onclick="openFillStrokeModal()">Fill, Stroke & Effects... <span>Ctrl+U</span></button>
+<button onclick="openObjectInspectorModal()">Object Properties & Name...</button>
+<div class="sep"></div>
+<button onclick="arrangeItem('front')">Bring to Front</button>
+<button onclick="arrangeItem('forward')">Bring Forward</button>
+<button onclick="arrangeItem('backward')">Send Backward</button>
+<button onclick="arrangeItem('back')">Send Behind Text (Back)</button>
+<div class="sep"></div>
+<button onclick="openAlignObjectsModal()">Align & Distribute Objects...</button>
+<button onclick="centerSelectedOnPage()">Center on Page</button>
+<button onclick="groupSelected()">Group <span>Ctrl+G</span></button>
+<button onclick="ungroupSelected()">Ungroup <span>Shift+Ctrl+G</span></button>
+<button onclick="toggleLock()">Lock / Unlock Position <span>Ctrl+L</span></button>
+<button onclick="toggleNonPrinting()">Non-Printing</button>
+<div class="sep"></div>
+<button onclick="insertTableModal()">Insert Table...</button>
+<button onclick="openPolygonModal()">Polygon Settings...</button>
+<button onclick="openRoundedModal()">Rounded Corners...</button>
+<button onclick="openBorderFramesModal()">Decorative Page Borders...</button>
+<button onclick="openTreeBuilderModal()">वंशावळ (Family Tree) Settings...</button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">AI Studio</button>
+<div class="dropdown">
+<button onclick="openAIWordStyleModal()">Word / Phrase Color & Size AI</button>
+<button onclick="openAIPromptLayoutModal()">Marathi Design Prompt AI</button>
+<button onclick="openAIMultiLayoutModal()">Multi-Layout Variations</button>
+<button onclick="openAITextAssistantModal()">Text Rewrite, Trim & Headlines</button>
+<button onclick="openMarathiProofModal()">Marathi Proof-Check & Quality</button>
+<button onclick="openPreflightModal()">Pre-Flight & Health Score</button>
+<button onclick="openPrintJobCardModal()">Print Job Card & Cost</button>
+<button onclick="openPublishingExportModal()">eBook / Web / QR / Archive</button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">Utilities</button>
+<div class="dropdown">
+<button onclick="openFindChangeModal()">Find / Change... <span>Ctrl+F</span></button>
+<button onclick="openGlobalSearchModal()">Smart Search & Tags</button>
+<button onclick="runWordCounter()">Word & Doc Counter</button>
+<button onclick="openTOCModal()">Create TOC...</button>
+<button onclick="openIndexEntryModal()">Add Index Entry... <span>Ctrl+Y</span></button>
+<button onclick="createIndexBlock()">Create Index...</button>
+<button onclick="openBookModal()">Book...</button>
+<button onclick="buildBooklet()">Build Booklet</button>
+<button onclick="saveForServiceProvider()">Save for Service Provider...</button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">View</button>
+<div class="dropdown">
+<button onclick="setZoom(1)">Actual Size (100%) <span>Ctrl+1</span></button>
+<button onclick="setZoom(0.75)">75% Size <span>Ctrl+7</span></button>
+<button onclick="setZoom(0.5)">50% Size <span>Ctrl+5</span></button>
+<button onclick="setZoom(2)">200% Size <span>Ctrl+2</span></button>
+<div class="sep"></div>
+<button onclick="toggleClassicModernMode()">Switch Classic / Modern UI</button>
+<button onclick="cycleRulerUnit()">Ruler Unit: <b id="rulerUnitLabel">pt</b></button>
+<button onclick="toggleSmartGuides()">Smart Guides: <b id="smartGuidesLabel">ON</b></button>
+<button onclick="clearGuides()">Clear Ruler Guides</button>
+<button onclick="toggleLockGuides()">Lock Guides: <b id="lockGuidesLabel">OFF</b></button>
+<button onclick="toggleSnap()">Snap to Guides: <b id="snapLabel">ON</b></button>
+</div>
+</div>
+<div class="menu-group">
+<button class="menu-title" onclick="toggleMenuDropdown(event, this)">Window</button>
+<div class="dropdown">
+<button onclick="togglePalette('toolPalette')">Show/Hide Tools</button>
+<button onclick="togglePalette('controlPalette')">Show/Hide Control Palette</button>
+<button onclick="openFloatingDock('colors')">Colors <span>Ctrl+J</span></button>
+<button onclick="openFloatingDock('styles')">Show Styles <span>Ctrl+B</span></button>
+<button onclick="openFloatingDock('layers')">Show Layers <span>Ctrl+8</span></button>
+<button onclick="openFloatingDock('library')">Show Library</button>
+<button onclick="openFloatingDock('ai')">Show AI & Proofing</button>
+</div>
+</div>
+</div>
+
+<!-- Touch Quick Action Bar -->
+<div class="touch-strip">
+<button id="btnMultiTouch" onclick="toggleMultiSelectMode()">+ Multi</button>
+<button onmousedown="event.preventDefault()" onclick="editSelectedTextNow()">Edit Text</button>
+<button onmousedown="event.preventDefault()" onclick="startDirectMarginTextBox()">Margin Box</button>
+<button id="btnPositionBar" onclick="togglePositionDrawer()">Position</button>
+<button onclick="duplicateSelected()">Duplicate</button>
+<button onclick="saveBundleToFolders()">+ Folder</button>
+<button onclick="openShapesGallery()">Shapes (A-Z)</button>
+<button onclick="openTreeBuilderModal()">वंशावळ</button>
+<button onclick="openBorderFramesModal()">Borders</button>
+<button onclick="document.getElementById('quickImageInput').click()">Photo</button>
+<button onclick="fitBoxToPageMargin()">Fit Margin</button>
+<button onclick="undoAction()">Undo</button>
+<button onclick="redoAction()">Redo</button>
+<button onclick="deleteSelected()">Del</button>
+<button onclick="openAIWordStyleModal()">Word AI</button>
+<button onclick="openMarathiProofModal()">Proof</button>
+<button onclick="openCommandPalette()">Search</button>
+<button class="btn-changes-export" onclick="exportChangesAll()">changes.all</button>
+<button onclick="document.getElementById('loadChangesAllInput').click()">Load .all</button>
+<button onclick="clearSavedCache()">Clear Cache</button>
+<button onclick="saveProjectFileDirect()">Save</button>
+<button onclick="saveJSON()">PDF</button>
+</div>
+
+<!-- PixelLab Style Position & 0.1/0.10 px Fine Nudge Bar -->
+<div class="position-drawer" id="positionDrawer" style="display:none;">
+<div class="pos-block">
+<span class="pos-lbl">९-पॉइंट स्थान (Page Align): </span>
+<div class="pos-9-grid">
+<button onclick="alignSelectedTo9Point('top-left')" title="डावीकडे वर">Top-L</button>
+<button onclick="alignSelectedTo9Point('top-center')" title="मध्यभागी वर">↑ Top-C</button>
+<button onclick="alignSelectedTo9Point('top-right')" title="उजवीकडे वर">Top-R</button>
+<button onclick="alignSelectedTo9Point('mid-left')" title="डावीकडे मध्ये">Mid-L</button>
+<button class="center-page-btn" onclick="centerSelectedOnPage()" title="अचूक पानाच्या मध्यभागी">+ Center on Page</button>
+<button onclick="alignSelectedTo9Point('mid-right')" title="उजवीकडे मध्ये">→ Mid-R</button>
+<button onclick="alignSelectedTo9Point('bot-left')" title="डावीकडे खाली">Bot-L</button>
+<button onclick="alignSelectedTo9Point('bot-center')" title="मध्यभागी खाली">↓ Bot-C</button>
+<button onclick="alignSelectedTo9Point('bot-right')" title="उजवीकडे खाली">Bot-R</button>
+</div>
+</div>
+<div class="pos-block">
+<span class="pos-lbl">सूक्ष्म सरकवा (0.1/0.10 px):</span>
+<div class="nudge-row">
+<select id="nudgeStepSelect" title="सरकवण्याचे अंतर">
+<option value="0.1" selected>0.1 px</option>
+<option value="0.10">0.10 px</option>
+<option value="1">1 px</option>
+<option value="5">5 px</option>
+</select>
+<button onclick="nudgeSelectedFine(-1, 0)" title="डावीकडे">◀</button>
+<button onclick="nudgeSelectedFine(0, -1)" title="वर">▲</button>
+<button onclick="nudgeSelectedFine(0, 1)" title="खाली">▼</button>
+<button onclick="nudgeSelectedFine(1, 0)" title="उजवीकडे">▶</button>
+<span id="posReadout" class="pos-readout">X: 0.00 | Y: 0.00</span>
+</div>
+</div>
+</div>
+
+<div class="main-desk">
+<div class="top-ruler-row">
+<div class="zero-corner" id="zeroCorner" title="Drag to move Zero Point, Tap to Reset">+</div>
+<canvas id="topRulerCanvas"></canvas>
+</div>
+<div class="desk-middle">
+<div class="left-ruler-col">
+<canvas id="leftRulerCanvas"></canvas>
+</div>
+
+<!-- Classic 2-Column Floating Toolbox + Font Tool & Font Converter Below Arrow & Text -->
+<div class="tool-palette" id="toolPalette">
+<div class="palette-grip" id="toolGrip" title="Drag Toolbox"></div>
+<button class="tool-btn active" data-tool="pointer" title="Pointer Tool">↖</button>
+<button class="tool-btn" data-tool="text" title="Text Tool">T</button>
+<button class="tool-btn special-tool" data-tool="fontTool" id="btnFontTool" onclick="toggleSpecialFontPanel(event)" title="Font Tool (ON/OFF & Special Fonts)">F</button>
+<button class="tool-btn special-tool" data-tool="fontConverter" id="btnFontConverterTool" onclick="toggleFontConverterPanel(event)" title="Font Converter (English/Marathi → Selected Font)">🔁</button>
+<button class="tool-btn" data-tool="rotate" title="Rotating Tool">↻</button>
+<button class="tool-btn" data-tool="crop" title="Cropping Tool">✂</button>
+<button class="tool-btn" data-tool="line" title="Line Tool">/</button>
+<button class="tool-btn" data-tool="cline" title="Constrained Line">-</button>
+<button class="tool-btn" data-tool="rect" title="Rectangle Tool">▭</button>
+<button class="tool-btn" data-tool="rectFrame" title="Rectangle Frame">⌧</button>
+<button class="tool-btn" data-tool="ellipse" title="Ellipse Tool">○</button>
+<button class="tool-btn" data-tool="ellipseFrame" title="Ellipse Frame">⊕</button>
+<button class="tool-btn" data-tool="polygon" title="Polygon Tool">⬡</button>
+<button class="tool-btn" data-tool="polygonFrame" title="Polygon Frame">⬢</button>
+<button class="tool-btn" data-tool="hand" title="Hand Tool">✋</button>
+<button class="tool-btn" data-tool="zoom" title="Zoom Tool">🔍</button>
+<button class="tool-btn special-tool" data-tool="shapesGallery" onclick="openShapesGallery()" title="All Shapes (A to Z)">★</button>
+<button class="tool-btn special-tool" data-tool="familyTree" onclick="openTreeBuilderModal()" title="वंशावळ (Family Tree) Connector">🌳</button>
+</div>
+
+<!-- Font Converter ON/OFF Box -->
+<div class="font-converter-panel" id="fontConverterPanel" style="display:none;">
+<div class="fcp-title">🔁 Font Converter</div>
+<div class="fcp-btns">
+<button type="button" id="btnFontConvOn" class="fcp-btn fcp-on" onclick="setFontConverterState(true)">ON</button>
+<button type="button" id="btnFontConvOff" class="fcp-btn fcp-off active" onclick="setFontConverterState(false)">OFF</button>
+</div>
+</div>
+
+<!-- Special Font Tool Panel (Top ON/OFF + Serial 1-45 Font List) -->
+<div class="special-font-panel" id="specialFontPanel" style="display:none;">
+<div class="sfp-top">
+<button type="button" id="btnSpecialFontToggle" class="sfp-toggle-btn" onclick="toggleSpecialFontMaster()">OFF</button>
+<button type="button" class="sfp-close-btn" onclick="document.getElementById('specialFontPanel').style.display='none'">X</button>
+</div>
+<div class="sfp-list" id="specialFontList"></div>
+</div>
+
+<div class="pasteboard" id="pasteboard">
+<div class="page-stage" id="pageStage">
+<div class="spread-wrap">
+<div class="page facing-left" id="facingLeftPage" style="display:none;">
+<div class="margin-box" id="leftMarginBox"></div>
+<div class="page-num-badge" id="leftPageNumBadge"></div>
+</div>
+<div class="page" id="page">
+<div class="master-banner" id="masterBanner">MASTER PAGE (L/R)</div>
+<div class="margin-box" id="marginBox"></div>
+<div class="page-num-badge" id="pageNumBadge"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="story-editor" id="storyEditor" style="display:none;">
+<div class="story-header">
+<b>Story Editor (Ctrl+E)</b>
+<button onclick="toggleStoryView()">Return to Layout</button>
+</div>
+<textarea id="storyTextarea"></textarea>
+</div>
+<div class="floating-dock" id="floatingDock" style="display:none;">
+<div class="dock-header">
+<span id="dockTitle">Colors</span>
+<button onclick="document.getElementById('floatingDock').style.display='none'">X</button>
+</div>
+<div class="dock-tabs">
+<button onclick="openFloatingDock('colors')">Colors</button>
+<button onclick="openFloatingDock('styles')">Styles</button>
+<button onclick="openFloatingDock('layers')">Layers</button>
+<button onclick="openFloatingDock('library')">Library</button>
+<button onclick="openFloatingDock('ai')">AI</button>
+</div>
+<div class="dock-body" id="dockBody"></div>
+</div>
+</div>
+</div>
+
+<!-- Control Palette -->
+<div class="control-palette" id="controlPalette">
+<div class="cp-grip"></div>
+<div class="cp-mode-col">
+<button class="cp-tab active" id="btnCharView" onclick="switchCpView('char')">T</button>
+<button class="cp-tab" id="btnParaView" onclick="switchCpView('para')">¶</button>
+</div>
+<div class="proxy-box" title="Reference Proxy">
+<div class="proxy-dot active" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+<div class="proxy-dot" onclick="selectProxyDot(this)"></div>
+</div>
+<div class="cp-view" id="cpCharView">
+<div class="cp-stack">
+<div class="cp-row">
+<select id="fontFamily" onchange="applyFormat()">
+<optgroup id="zipGroup_newlipi" label="New Lipi 220709 / Non-Unicode">
+<option value="'newlipi220709', 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', sans-serif">New Lipi 220709</option>
+<option value="'ARJUN_TH', 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', sans-serif">ARJUN_TH</option>
+<option value="'ARJUN_WD', 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', sans-serif">ARJUN_WD</option>
+<option value="'Marathi Sharada Normal', 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', sans-serif">Marathi Sharada Normal</option>
+<option value="'Marathi-Kanak Normal', 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', sans-serif">Marathi-Kanak Normal</option>
+<option value="'Priya', 'Tiro Devanagari Marathi', 'Noto Sans Devanagari', sans-serif">Priya</option>
+</optgroup>
+<optgroup id="zipGroup_shreelipi" label="shreelipi.ttf.zip">
+<option value="'Font30714', 'Tiro Devanagari Marathi', 'Mukta', 'Noto Sans Devanagari', serif">Shreelipi_0714</option>
+</optgroup>
+<optgroup id="zipGroup_shivaji" label="shivaji.ttf.zip"></optgroup>
+<optgroup id="zipGroup_krutidev" label="krutidev.ttf.zip"></optgroup>
+<optgroup id="zipGroup_kiran" label="kiran.ttf.zip"></optgroup>
+<optgroup id="zipGroup_dvbw" label="dvbw.ttf.zip"></optgroup>
+<optgroup label="Unicode मालिका">
+<option value="'Noto Sans Devanagari', Mangal, sans-serif" selected>Noto Sans Devanagari (मराठी)</option>
+<option value="'Mukta', sans-serif">Mukta (मुक्ता मराठी)</option>
+<option value="'Tiro Devanagari Marathi', serif">Tiro Devanagari Marathi</option>
+<option value="Mangal, Kokila, sans-serif">Mangal / Kokila</option>
+</optgroup>
+</select>
+<button type="button" onmousedown="event.preventDefault()" onclick="toggleProp('bold')"><b>B</b></button>
+<button type="button" onmousedown="event.preventDefault()" onclick="toggleProp('italic')"><i>I</i></button>
+<button type="button" onmousedown="event.preventDefault()" onclick="toggleProp('underline')"><u>U</u></button>
+<button type="button" onmousedown="event.preventDefault()" onclick="toggleProp('reverse')">R</button>
+</div>
+<div class="cp-row">
+<label>Size:<input type="number" id="fontSize" value="12" min="6" max="140" onchange="applyFormat()" /></label>
+<div class="quick-size-strip">
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(8)">8</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(10)">10</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(11)">11</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(12)">12</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(14)">14</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(16)">16</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(18)">18</button>
+<button type="button" onmousedown="event.preventDefault()" onclick="setQuickFontSize(24)">24</button>
+</div>
+<label title="सिलेक्ट केलेल्या ओळींमधील उभे अंतर">Lead:
+<button type="button" class="mini-adj" onmousedown="event.preventDefault()" onclick="stepSpacing('lead', -1)">-</button>
+<input type="number" id="lineLeading" value="14.4" step="0.5" min="4" max="200" oninput="applySelectionSpacing('lead', this.value)" onchange="applySelectionSpacing('lead', this.value)" />
+<button type="button" class="mini-adj" onmousedown="event.preventDefault()" onclick="stepSpacing('lead', 1)">+</button>
+</label>
+<label title="सिलेक्ट केलेल्या ओळीतील शब्दांमधील सारखे अंतर (px)">Word:
+<button type="button" class="mini-adj" onmousedown="event.preventDefault()" onclick="stepSpacing('word', -1)">-</button>
+<input type="number" id="wordSpacingInput" value="0" step="0.5" min="-20" max="150" oninput="applySelectionSpacing('word', this.value)" onchange="applySelectionSpacing('word', this.value)" />
+<button type="button" class="mini-adj" onmousedown="event.preventDefault()" onclick="stepSpacing('word', 1)">+</button>
+</label>
+<label title="सिलेक्ट केलेल्या शब्द/ओळीतील अक्षरांमधील अंतर (px)">Char:
+<button type="button" class="mini-adj" onmousedown="event.preventDefault()" onclick="stepSpacing('char', -0.2)">-</button>
+<input type="number" id="charSpacingInput" value="0" step="0.1" min="-10" max="80" oninput="applySelectionSpacing('char', this.value)" onchange="applySelectionSpacing('char', this.value)" />
+<button type="button" class="mini-adj" onmousedown="event.preventDefault()" onclick="stepSpacing('char', 0.2)">+</button>
+</label>
+<label>Track:<select id="trackPreset" onchange="applyTracking()">
+<option value="0">Normal</option>
+<option value="-1">Tight</option>
+<option value="1.5">Loose</option>
+<option value="3">Very Loose</option>
+</select></label>
+</div>
+</div>
+</div>
+<div class="cp-view" id="cpParaView" style="display:none;">
+<div class="cp-stack">
+<div class="cp-row">
+<button onclick="setAlign('left')">⇤</button>
+<button onclick="setAlign('center')">↔</button>
+<button onclick="setAlign('right')">⇥</button>
+<button onclick="setAlign('justify')">≡</button>
+</div>
+<div class="cp-row">
+<label>Left:<input type="number" id="pLeftInd" value="0" onchange="applyParaProps()" /></label>
+<label>First:<input type="number" id="pFirstInd" value="0" onchange="applyParaProps()" /></label>
+<label>Before:<input type="number" id="pSpaceBefore" value="0" onchange="applyParaProps()" /></label>
+</div>
+</div>
+</div>
+<div class="cp-stack">
+<div class="cp-row">
+<label>X:<input type="number" id="objX" step="0.1" value="0" onchange="applyPos()" /></label>
+<label>W:<input type="number" id="objW" value="100" onchange="applyDimensions()" /></label>
+<label>Rot:<input type="number" id="rotateDeg" value="0" onchange="applyFormat()" /></label>
+</div>
+<div class="cp-row">
+<label>Y:<input type="number" id="objY" step="0.1" value="0" onchange="applyPos()" /></label>
+<label>H:<input type="number" id="objH" value="100" onchange="applyDimensions()" /></label>
+<label>Skew:<input type="number" id="skewDeg" value="0" onchange="applyFormat()" /></label>
+</div>
+</div>
+</div>
+
+<!-- Bottom Page Bar -->
+<div class="page-bar">
+<div class="master-pair">
+<button class="pm-page-icon master-icon" id="btnMasterL" onclick="switchToMaster('L')" title="Left Master Page (L) उघडा">L</button>
+<button class="pm-page-icon master-icon" id="btnMasterR" onclick="switchToMaster('R')" title="Right Master Page (R) उघडा">R</button>
+<button class="master-toggle-btn" id="btnToggleMasterL" onclick="togglePageMaster('L')" title="सध्याच्या पानावर L मास्टर चालू/बंद करा">L: OFF</button>
+<button class="master-toggle-btn" id="btnToggleMasterR" onclick="togglePageMaster('R')" title="सध्याच्या पानावर R मास्टर चालू/बंद करा">R: OFF</button>
+</div>
+<button class="page-nav-btn" onclick="prevPage()">◀</button>
+<div class="page-tabs-scroll" id="pageTabs"></div>
+<button class="page-nav-btn" onclick="nextPage()">▶</button>
+<button class="page-nav-btn" onclick="addPage()">+ Page</button>
+<div class="page-tabs-scroll" id="changeFoldersBar"></div>
+<select id="zoomSelect" onchange="setZoom(this.value)">
+<option value="0.5">50%</option>
+<option value="0.75">75%</option>
+<option value="1" selected>100%</option>
+<option value="1.5">150%</option>
+<option value="2">200%</option>
+</select>
+</div>
+
+<!-- Long-Press Context Menu -->
+<div class="context-menu" id="contextMenu" style="display:none;">
+<div class="cm-header" id="cmDragGrip" title="ओढून एका जागी स्थिर ठेवा">
+<span id="cmTitle">Object Controls (Drag)</span>
+<button class="cm-close" onclick="hideContextMenu()">X</button>
+</div>
+<div class="cm-dim-box">
+<div class="cm-dim-row">
+<span>Width:</span>
+<div class="stepper">
+<button onclick="nudgeBoxSize('w', -10)">-</button>
+<input type="number" id="cmWidthInput" onchange="setBoxSizeDirect('w', this.value)" />
+<button onclick="nudgeBoxSize('w', 10)">+</button>
+</div>
+</div>
+<div class="cm-dim-row">
+<span>Height:</span>
+<div class="stepper">
+<button onclick="nudgeBoxSize('h', -10)">-</button>
+<input type="number" id="cmHeightInput" onchange="setBoxSizeDirect('h', this.value)" />
+<button onclick="nudgeBoxSize('h', 10)">+</button>
+</div>
+</div>
+</div>
+<button class="cm-highlight" onclick="fitBoxToPageMargin(); hideContextMenu();">Fit to Page Margin (Pink)</button>
+<button class="cm-highlight-col" onclick="fitBoxToColumnMargin(); hideContextMenu();">Fit to Column Margin</button>
+<button onclick="centerSelectedOnPage(); hideContextMenu();">+ Center on Page</button>
+<button onclick="duplicateSelected(); hideContextMenu();">Duplicate</button>
+<button id="cmEditShapeTextBtn" onclick="editShapeTextNow(); hideContextMenu();">Write Text Inside Shape</button>
+<button id="cmTreeConfigBtn" style="display:none;" onclick="openTreeBuilderModal(true); hideContextMenu();">Edit वंशावळ Branches / Stubs</button>
+<button onclick="arrangeItem('back'); hideContextMenu();">Send Behind Text (Back)</button>
+<button onclick="arrangeItem('front'); hideContextMenu();">Bring to Front</button>
+<button onclick="toggleLock(); hideContextMenu();">Lock/Unlock Position</button>
+<button onclick="openFillStrokeModal(); hideContextMenu();">Fill & Stroke Color</button>
+<button onclick="openObjectInspectorModal(); hideContextMenu();">Object Name & Properties</button>
+<button onclick="deleteSelected(); hideContextMenu();">Delete</button>
+</div>
+
+<!-- Universal Modal -->
+<div class="modal-backdrop" id="universalModal">
+<div class="modal" id="modalContent"></div>
+</div>
+<input type="file" id="openFileInput" accept=".json,.pmd" style="display:none;" onchange="loadJSON(event)" />
+<input type="file" id="loadChangesAllInput" accept=".all,.json" style="display:none;" onchange="loadChangesAllFromFile(event)" />
+<input type="file" id="placeFileInput" accept=".txt,.csv,.json,image/*" style="display:none;" onchange="placeExternalFile(event)" />
+<input type="file" id="quickImageInput" accept="image/*" style="display:none;" onchange="placeExternalFile(event)" />
+<script src="app.js"></script>
+</body>
+</html>
